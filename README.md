@@ -12,4 +12,6 @@ as a PNG. The Jupyter notebooks and datasets are not uploaded.
 ```
 week01/Week1.docx        Week 1 — NumPy: arrays, arange, shape and reshape
 week01/week1.png         Week 1 screenshot
+week02/Week2.docx        Week 2 — Pandas: DataFrames, groupby and apply
+week02/week2.png         Week 2 screenshot
 ```
