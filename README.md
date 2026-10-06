@@ -14,4 +14,6 @@ week01/Week1.docx        Week 1 — NumPy: arrays, arange, shape and reshape
 week01/week1.png         Week 1 screenshot
 week02/Week2.docx        Week 2 — Pandas: DataFrames, groupby and apply
 week02/week2.png         Week 2 screenshot
+week03/Week3.docx        Week 3 — Pandas and Seaborn: exploring telecom churn data
+week03/week3.png         Week 3 screenshot
 ```
