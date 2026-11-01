@@ -20,4 +20,6 @@ week04/Week4.docx        Week 4 — MLP neural network: S&P 500 index price fore
 week04/week4.png         Week 4 screenshot
 week05/Week5.docx        Week 5 — 1D CNN: EUR/USD next-tick price forecast
 week05/week5.png         Week 5 screenshot
+week06/Week6.docx        Week 6 — Data preprocessing: GOLD 2022 High and Low bid price chart
+week06/week6.png         Week 6 screenshot
 ```
