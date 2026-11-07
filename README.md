@@ -22,4 +22,6 @@ week05/Week5.docx        Week 5 — 1D CNN: EUR/USD next-tick price forecast
 week05/week5.png         Week 5 screenshot
 week06/Week6.docx        Week 6 — Data preprocessing: GOLD 2022 High and Low bid price chart
 week06/week6.png         Week 6 screenshot
+week07/Week7.docx        Week 7 — LSTM: GOLD High and Low price forecast during the next 5 minutes
+week07/week7.png         Week 7 screenshot
 ```
