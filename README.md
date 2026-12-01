@@ -24,6 +24,9 @@ week06/Week6.docx        Week 6 — Data preprocessing: GOLD 2022 High and Low b
 week06/week6.png         Week 6 screenshot
 week07/Week7.docx        Week 7 — LSTM: GOLD High and Low price forecast during the next 5 minutes
 week07/week7.png         Week 7 screenshot
+week10/Week10.docx       Week 10 — Wait-Attention (Flat-Trend) LSTM on GOLD: optimised model retrained with epochs 34, batch_size 14
+week10/week10_part1.png  Week 10 screenshot, part 1: EarlyStopping, ModelCheckpoint and model.fit() training
+week10/week10_part2.png  Week 10 screenshot, part 2: test accuracy, classification report and Accuracy graph
 week11/Week11.docx       Week 11 — Credit scoring: own LSTM model added to the ML models performance chart
 week11/week11_part1.png  Week 11 screenshot, part 1: own LSTM model, training and test results
 week11/week11_part2.png  Week 11 screenshot, part 2: LSTM metrics added to the models performance chart
